@@ -89,7 +89,7 @@
   </url>
   <url>
     <loc>https://matterasystems.com/blog/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -162,6 +162,12 @@
   <url>
     <loc>https://matterasystems.com/blog/como-automatizar-una-inmobiliaria.html</loc>
     <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://matterasystems.com/blog/como-elegir-agencia-de-automatizacion.html</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
